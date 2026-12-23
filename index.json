@@ -4,42 +4,42 @@
   "iso": "ZM",
   "name": "Zambia"
  },
- "at": "2026-12-09T15:19:18Z",
+ "at": "2026-12-23T13:00:29Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 43585,
+ "count": 43600,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 13670,
-   "bytes": 899723,
+   "count": 13669,
+   "bytes": 899734,
    "south": -18.0659,
    "north": -15.4335
   },
   {
    "file": "places/part-0002.json",
    "count": 13670,
-   "bytes": 899725,
+   "bytes": 899755,
    "south": -15.4336,
    "north": -15.3732
   },
   {
    "file": "places/part-0003.json",
-   "count": 13245,
-   "bytes": 899775,
-   "south": -15.3732,
-   "north": -10.9613
+   "count": 13243,
+   "bytes": 899725,
+   "south": -15.3733,
+   "north": -10.9733
   },
   {
    "file": "places/part-0004.json",
-   "count": 3000,
-   "bytes": 198428,
-   "south": -10.9613,
+   "count": 3018,
+   "bytes": 199600,
+   "south": -10.9725,
    "north": -4.1982
   }
  ],
- "bytes": 2897651,
+ "bytes": 2898814,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
@@ -57,8 +57,17 @@
   ],
   "bytes": 108219
  },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-23T13:00:29Z",
+  "count": 823,
+  "routes": 122,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
+ },
  "repository": "civic-perks-osm-zm",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 9426
+ "cells": 9433
 }
